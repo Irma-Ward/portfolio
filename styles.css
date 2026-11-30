@@ -908,3 +908,10 @@ section {
         transition: none;
     }
 }
+
+/* The nav wraps to two rows at these widths, so keep section headings clear of it */
+@media (min-width: 481px) and (max-width: 720px) {
+    section[id] {
+        scroll-margin-top: 40px;
+    }
+}
